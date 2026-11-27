@@ -1,6 +1,6 @@
 
 import { useEffect, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { useSearchParams } from 'react-router-dom';
 
 import {
   ArrowLeft,
@@ -18,6 +18,7 @@ import { useStudy } from '../hooks/useStudy';
 import { toLocalDate } from '../data/initialData';
 
 import { Button } from '../components/ui/Button/Button';
+import { ButtonLink } from '../components/ui/Button/ButtonLink';
 import { Select } from '../components/ui/Select/Select';
 import { Badge } from '../components/ui/Badge/Badge';
 import { Card } from '../components/ui/Card/Card';
@@ -526,8 +527,10 @@ export function FocusPage() {
           </p>
         </div>
 
-        <Link
+        <ButtonLink
           to="/"
+          variant="outline"
+          size="sm"
           className="uf-focus__back-link"
         >
           <ArrowLeft
@@ -535,7 +538,7 @@ export function FocusPage() {
             aria-hidden="true"
           />
           Мій день
-        </Link>
+        </ButtonLink>
       </header>
 
       <div className="uf-focus__stats">
@@ -876,12 +879,14 @@ export function FocusPage() {
                     </Button>
                   )}
 
-                <Link
+                <ButtonLink
                   to="/"
+                  variant="outline"
+                  size="sm"
                   className="uf-focus__back-link"
                 >
                   Повернутися до Мого дня
-                </Link>
+                </ButtonLink>
               </div>
             </div>
           </Card>

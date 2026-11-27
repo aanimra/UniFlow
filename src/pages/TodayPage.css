@@ -302,49 +302,9 @@
   cursor: not-allowed;
 }
 
-/* ============================================
-   START FOCUS LINK
-   ============================================ */
-
+/* Match the Focus Today row height without duplicating Button styles. */
 .uf-dashboard__focus-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
   min-height: 40px;
-  padding: 9px 14px;
-
-  border: 1px solid var(--color-primary);
-  border-radius: var(--radius-md);
-
-  background: var(--color-primary);
-  color: #ffffff;
-
-  text-align: center;
-  text-decoration: none;
-  font-size: var(--font-size-sm);
-  font-weight: 600;
-  line-height: 1.3;
-
-  transition:
-    background 150ms ease,
-    border-color 150ms ease;
-}
-
-.uf-dashboard__focus-link:hover {
-  background: var(--color-primary-hover, #4937b0);
-  border-color: var(--color-primary-hover, #4937b0);
-  color: #ffffff;
-}
-
-.uf-dashboard__focus-link:active {
-  background: var(--color-primary-active, #392a8e);
-  color: #ffffff;
-}
-
-.uf-dashboard__focus-link:focus-visible {
-  outline: 3px solid var(--color-primary-active, #392a8e);
-  outline-offset: 3px;
 }
 
 /* ============================================
@@ -491,7 +451,7 @@
     flex: 1;
   }
 
-  .uf-task-row__actions > .uf-button {
+  .uf-task-row__actions > .ui-button {
     width: 100%;
   }
 }

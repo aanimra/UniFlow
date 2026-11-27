@@ -1,6 +1,5 @@
 
 import { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
 
 import {
   ArrowDown,
@@ -15,6 +14,7 @@ import { useStudy } from '../hooks/useStudy';
 import { toLocalDate } from '../data/initialData';
 
 import { Button } from '../components/ui/Button/Button';
+import { ButtonLink } from '../components/ui/Button/ButtonLink';
 import { Badge } from '../components/ui/Badge/Badge';
 import { Card } from '../components/ui/Card/Card';
 
@@ -665,17 +665,13 @@ export function TodayPage() {
 
                           {/* START FOCUS */}
 
-                          <Link
-                            to={
-                              `/focus?task=` +
-                              encodeURIComponent(
-                                task.id
-                              )
-                            }
+                          <ButtonLink
+                            to={`/focus?task=${encodeURIComponent(task.id)}`}
+                            size="sm"
                             className="uf-dashboard__focus-link"
                           >
                             Почати фокус
-                          </Link>
+                          </ButtonLink>
 
                           {/* COMPLETE TASK */}
 

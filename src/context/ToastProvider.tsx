@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { ReactNode } from 'react';
 import { Toast } from '../components/ui/Toast/Toast';
-import { ToastContext } from './ToastContextDefinition'; ;
+import { ToastContext } from './ToastContextDefinition';
 import type { ToastMessage } from './ToastContextDefinition';
 
 interface ActiveToast extends ToastMessage {

@@ -1,5 +1,5 @@
-
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
+import { buttonClassNames } from './buttonStyles';
 import './Button.css';
 
 export type ButtonVariant =
@@ -36,15 +36,7 @@ export function Button({
       type={type}
       disabled={isDisabled}
       aria-busy={loading || undefined}
-      className={[
-        'ui-button',
-        `ui-button--${variant}`,
-        `ui-button--${size}`,
-        loading ? 'ui-button--loading' : '',
-        className,
-      ]
-        .filter(Boolean)
-        .join(' ')}
+      className={buttonClassNames(variant, size, className, loading)}
     >
       {loading && (
         <span

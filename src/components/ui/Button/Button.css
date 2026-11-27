@@ -1,4 +1,3 @@
-
 .ui-button {
   display: inline-flex;
   align-items: center;
@@ -42,7 +41,7 @@
 /* Primary */
 .ui-button--primary {
   background: var(--color-primary);
-  color: #fff;
+  color: var(--color-text-inverse);
 }
 
 .ui-button--primary:not(:disabled):hover {
@@ -61,11 +60,11 @@
 }
 
 .ui-button--secondary:not(:disabled):hover {
-  background: #dfd8fa;
+  background: var(--color-primary-soft-hover);
 }
 
 .ui-button--secondary:not(:disabled):active {
-  background: #cfc5f4;
+  background: var(--color-primary-soft-active);
   transform: scale(0.98);
 }
 
@@ -89,15 +88,15 @@
 /* Danger */
 .ui-button--danger {
   background: var(--color-error);
-  color: #fff;
+  color: var(--color-text-inverse);
 }
 
 .ui-button--danger:not(:disabled):hover {
-  background: #951a2c;
+  background: var(--color-error-hover);
 }
 
 .ui-button--danger:not(:disabled):active {
-  background: #781421;
+  background: var(--color-error-active);
   transform: scale(0.98);
 }
 

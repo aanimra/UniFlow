@@ -17,6 +17,7 @@ import { useStudy } from '../hooks/useStudy';
 import { toLocalDate } from '../data/initialData';
 
 import { Button } from '../components/ui/Button/Button';
+import { ButtonLink } from '../components/ui/Button/ButtonLink';
 import { Badge } from '../components/ui/Badge/Badge';
 import { Card } from '../components/ui/Card/Card';
 
@@ -325,14 +326,16 @@ export function WeekPage() {
           </p>
         </div>
 
-        <Link
+        <ButtonLink
           to="/tasks"
+          variant="outline"
+          size="md"
           className="uf-week__tasks-link"
         >
           <ListTodo size={18} aria-hidden="true" />
           Усі завдання
           <ArrowRight size={16} aria-hidden="true" />
-        </Link>
+        </ButtonLink>
       </header>
 
       {/* WEEK STATISTICS */}

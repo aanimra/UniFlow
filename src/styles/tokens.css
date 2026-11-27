@@ -4,6 +4,8 @@
   --color-primary-hover: #4937b0;
   --color-primary-active: #392a8e;
   --color-primary-soft: #eeeafd;
+  --color-primary-soft-hover: #dfd8fa;
+  --color-primary-soft-active: #cfc5f4;
 
   /* Text */
   --color-text: #202039;
@@ -17,12 +19,18 @@
   --color-surface-hover: #f1f2f9;
   --color-border: #d9dce8;
 
+  /* Neutral badge */
+  --color-neutral-soft: #e9eaf1;
+  --color-neutral-text: #44465c;
+
   /* Semantic colors */
   --color-success: #19734b;
   --color-success-soft: #e6f6ed;
   --color-warning: #926000;
   --color-warning-soft: #fff4d9;
   --color-error: #b42335;
+  --color-error-hover: #951a2c;
+  --color-error-active: #781421;
   --color-error-soft: #fdebee;
 
   /* Typography */
